@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mila – Homepage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__left">
+      <h1 class="hero__title">MILA</h1>
+      <div class="hero__arrow" aria-hidden="true">
+        <svg viewBox="0 0 24 60" width="28" height="64" fill="none" stroke="#c97a6e" stroke-width="1.2">
+          <line x1="12" y1="0" x2="12" y2="52" />
+          <polyline points="4,44 12,56 20,44" />
+        </svg>
+      </div>
+    </div>
+    <div class="hero__right">
+      <img src="images/1.png" alt="Mila" />
+    </div>
+  </section>
+
+  <!-- ÜBER MICH -->
+  <section class="about">
+    <div class="about__image">
+      <img src="images/3.png" alt="Mila Portrait" />
+    </div>
+    <div class="about__text">
+      <h2 class="section-title">ÜBER MICH</h2>
+      <p>Hi Schatz, ich bin Mila 🫢<br/>
+        Süß auf den ersten Blick, aber im Kopf viel versauter als du denkst 🌶️🥵 Hier zeige ich dir die Seite von mir, die sonst niemand zu sehen bekommt.</p>
+
+      <p>Private Bilder, freche Einblicke und selbstgedrehte Clips direkt aus meiner kleinen Welt 😜 Alles persönlich, nah und so, wie ich wirklich bin.</p>
+
+      <ul class="about__list">
+        <li>🌶️ Heiße Fotos & private Clips</li>
+        <li>🥵 Selbstgedrehte Momente nur für meine Community</li>
+        <li>😜 Persönliche Chats – ich antworte selbst</li>
+        <li>🫢 Verspielte Einblicke, die süchtig machen</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- MEHR VON MIR -->
+  <section class="more">
+    <h2 class="section-title">MEHR VON MIR</h2>
+    <p class="more__subtitle">Wenn dich das schon neugierig macht, warte ab, bis du meine private Seite siehst 🫢🌶️</p>
+
+    <div class="more__arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 60" width="22" height="56" fill="none" stroke="#c97a6e" stroke-width="1.2">
+        <line x1="12" y1="0" x2="12" y2="52" />
+        <polyline points="4,44 12,56 20,44" />
+      </svg>
+    </div>
+
+    <div class="gallery">
+      <img src="images/4.png" alt="" />
+      <img src="images/5.png" alt="" />
+      <img src="images/7.png" alt="" />
+      <img src="images/2.png" alt="" />
+      <img src="images/1.png" alt="" />
+    </div>
+  </section>
+
+  <!-- WAS ICH BIETE -->
+  <section class="offers">
+    <h2 class="section-title offers__title">WAS ICH<br/>BIETE</h2>
+    <div class="offers__image">
+      <img src="images/2.png" alt="Mila" />
+    </div>
+    <div class="offers__list">
+      <div class="offer">
+        <h3>Foto-Pakete</h3>
+        <p>Verschiedene Bilder- & Video-Bundles – privat, frech und mit genau der richtigen Portion Kopfkino 🥵</p>
+      </div>
+      <div class="offer">
+        <h3>Clips & Tapes</h3>
+        <p>Selbstgedrehte private Clips aus meinem Alltag – echt, verspielt und nur für Leute, die mehr von mir sehen wollen 🫢</p>
+      </div>
+      <div class="offer">
+        <h3>Sexchat</h3>
+        <p>Du möchtest direkt mit mir schreiben und mir sagen, was dir durch den Kopf geht? Dann komm näher 😜</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="cta__image">
+      <img src="images/6.png" alt="Mila" />
+    </div>
+    <div class="cta__content">
+      <h2>Klicke auf meinen Link :)</h2>
+      <p>Wenn du wissen möchtest, welche privaten Pakete ich anbiete oder direkt mit mir schreiben willst, dann klick einfach hier 🥵🌶️</p>
+      <a class="cta__button" href="https://t.me/+2Hw1EmICJG5kNjEy" target="_blank" rel="noopener">KLICK HIER</a>
+    </div>
+  </section>
+
+  <footer>
+    <button class="footer-link" data-modal="agb">Allgemeine Geschäftsbedingungen</button>
+    <button class="footer-link" data-modal="datenschutz">Datenschutzrichtlinie</button>
+  </footer>
+
+  <!-- Modal: AGB -->
+  <div class="modal" id="modal-agb" aria-hidden="true" role="dialog" aria-labelledby="agb-title">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="document">
+      <h2 id="agb-title" class="modal__title">Allgemeine Geschäftsbedingungen</h2>
+      <div class="modal__body">
+        <p>Diese Website wird privat betrieben. Alle Inhalte (Bilder, Texte, Videos) sind Eigentum des Betreibers und dürfen nicht ohne ausdrückliche Zustimmung kopiert, weiterverbreitet oder veröffentlicht werden.</p>
+        <p>Die Nutzung der angebotenen Inhalte und Dienste ist ausschließlich Personen ab 18&nbsp;Jahren gestattet. Mit dem Aufruf dieser Seite bestätigst du, volljährig zu sein.</p>
+        <p>Sollte dir etwas auf dieser Seite auffallen, das gegen geltendes Recht verstößt, kontaktiere uns bitte direkt, damit der Inhalt geprüft und gegebenenfalls entfernt werden kann.</p>
+      </div>
+      <div class="modal__actions">
+        <button class="modal__btn modal__btn--secondary" data-close>Schließen</button>
+        <a class="modal__btn modal__btn--primary" href="mailto:report@example.com">Bericht</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Datenschutz -->
+  <div class="modal" id="modal-datenschutz" aria-hidden="true" role="dialog" aria-labelledby="ds-title">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__dialog" role="document">
+      <h2 id="ds-title" class="modal__title">Datenschutzrichtlinie</h2>
+      <div class="modal__body">
+        <p>Personenbezogene Daten, die über diese Website eingegeben oder beim Besuch automatisch erfasst werden (z.&nbsp;B. IP-Adresse, Browsertyp), werden ausschließlich für den Betrieb der Seite und zur Kommunikation mit dir genutzt.</p>
+        <p>Es findet keine Weitergabe deiner Daten an Dritte zu Werbezwecken statt. Externe Links (z.&nbsp;B. Telegram) führen auf eigenständige Plattformen mit eigenen Datenschutzrichtlinien.</p>
+        <p>Du kannst jederzeit Auskunft über deine gespeicherten Daten erhalten oder deren Löschung verlangen.</p>
+      </div>
+      <div class="modal__actions">
+        <button class="modal__btn modal__btn--secondary" data-close>Schließen</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const openers = document.querySelectorAll('[data-modal]');
+      const modals = document.querySelectorAll('.modal');
+
+      function open(id) {
+        const m = document.getElementById('modal-' + id);
+        if (!m) return;
+        m.classList.add('is-open');
+        m.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+      function closeAll() {
+        modals.forEach(m => {
+          m.classList.remove('is-open');
+          m.setAttribute('aria-hidden', 'true');
+        });
+        document.body.style.overflow = '';
+      }
+
+      openers.forEach(btn => {
+        btn.addEventListener('click', () => open(btn.dataset.modal));
+      });
+      document.querySelectorAll('[data-close]').forEach(el => {
+        el.addEventListener('click', closeAll);
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') closeAll();
+      });
+    })();
+  </script>
+
+</body>
+</html>

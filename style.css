@@ -1,0 +1,339 @@
+/* ---------- Reset ---------- */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; overflow-x: hidden; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-weight: 300;
+  color: #1a1a1a;
+  background: #ffffff;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+img { display: block; max-width: 100%; height: auto; }
+
+/* ---------- Shared ---------- */
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-style: italic;
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  letter-spacing: 0.02em;
+  color: #111;
+  margin-bottom: 1.5rem;
+  line-height: 1.05;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+  align-items: stretch;
+}
+.hero__left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 4rem 5rem;
+  position: relative;
+}
+.hero__title {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 400;
+  font-size: clamp(4rem, 11vw, 10rem);
+  line-height: 1;
+  letter-spacing: 0.01em;
+  color: #111;
+}
+.hero__arrow {
+  margin-top: 4rem;
+}
+.hero__right {
+  position: relative;
+  overflow: hidden;
+}
+.hero__right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ---------- ÜBER MICH ---------- */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5rem;
+  padding: 6rem 5rem;
+}
+.about__image img {
+  width: 100%;
+  height: 80vh;
+  max-height: 700px;
+  object-fit: cover;
+  object-position: center;
+}
+.about__text p {
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+  color: #2a2a2a;
+  max-width: 460px;
+}
+.about__list {
+  list-style: none;
+  margin-top: 2rem;
+}
+.about__list li {
+  margin-bottom: 0.6rem;
+  font-size: 1rem;
+  color: #2a2a2a;
+}
+
+/* ---------- MEHR VON MIR ---------- */
+.more {
+  padding: 5rem 5rem 6rem;
+}
+.more__subtitle {
+  font-size: 1rem;
+  color: #2a2a2a;
+  margin-top: -0.6rem;
+  margin-bottom: 1.5rem;
+}
+.more__arrow {
+  margin: 1.5rem 0 3rem;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.2rem;
+}
+.gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ---------- WAS ICH BIETE ---------- */
+.offers {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 6rem 5rem;
+}
+.offers__title {
+  margin-bottom: 0;
+}
+.offers__image img {
+  width: 100%;
+  max-height: 540px;
+  object-fit: cover;
+  object-position: center;
+}
+.offer { margin-bottom: 2.2rem; }
+.offer h3 {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #111;
+}
+.offer p {
+  font-style: italic;
+  font-weight: 500;
+  color: #222;
+  max-width: 320px;
+  font-size: 0.98rem;
+}
+
+/* ---------- CTA ---------- */
+.cta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  padding: 5rem 5rem 8rem;
+}
+.cta__image img {
+  width: 100%;
+  max-height: 620px;
+  object-fit: cover;
+  object-position: center;
+}
+.cta__content {
+  text-align: center;
+  padding: 0 2rem;
+}
+.cta__content h2 {
+  font-family: 'Inter', sans-serif;
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+.cta__content p {
+  font-size: 1.15rem;
+  margin-bottom: 2.5rem;
+  color: #1a1a1a;
+}
+.cta__button {
+  display: inline-block;
+  background: #e63946;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1.25rem;
+  padding: 1.1rem 2.6rem;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+  transition: transform 0.15s ease, background 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 8px 24px rgba(230, 57, 70, 0.25);
+}
+.cta__button:hover {
+  background: #d62b39;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(230, 57, 70, 0.35);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  display: flex;
+  gap: 2rem;
+  padding: 1.5rem 5rem;
+  font-size: 0.8rem;
+  color: #777;
+  border-top: 1px solid #eee;
+}
+.footer-link {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+.footer-link:hover {
+  color: #111;
+  text-decoration: underline;
+}
+
+/* ---------- Modal ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+.modal.is-open {
+  display: flex;
+}
+.modal__backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(20, 20, 20, 0.35);
+  backdrop-filter: blur(2px);
+  -webkit-backdrop-filter: blur(2px);
+}
+.modal__dialog {
+  position: relative;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  width: 100%;
+  max-width: 520px;
+  padding: 2.2rem 2rem 1.6rem;
+  animation: modalIn 0.18s ease-out;
+}
+@keyframes modalIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+.modal__title {
+  font-family: 'Inter', sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #0c0c0c;
+  margin-bottom: 1.2rem;
+}
+.modal__body p {
+  font-size: 1rem;
+  color: #1d1d1d;
+  margin-bottom: 0.9rem;
+  line-height: 1.55;
+}
+.modal__body p:last-child { margin-bottom: 0; }
+.modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 1.6rem;
+}
+.modal__btn {
+  font-family: 'Inter', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.7rem 1.2rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.modal__btn--secondary {
+  background: transparent;
+  color: #111;
+}
+.modal__btn--secondary:hover {
+  background: #f1f1f1;
+}
+.modal__btn--primary {
+  background: #ededed;
+  color: #111;
+}
+.modal__btn--primary:hover {
+  background: #e0e0e0;
+}
+@media (max-width: 600px) {
+  .modal__dialog {
+    padding: 1.6rem 1.4rem 1.2rem;
+  }
+  .modal__title {
+    font-size: 1.4rem;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .hero,
+  .about,
+  .offers,
+  .cta {
+    grid-template-columns: 1fr;
+    padding: 3rem 1.5rem;
+    gap: 2.5rem;
+  }
+  .hero { min-height: auto; }
+  .hero__left { padding: 3rem 1.5rem 1rem; }
+  .hero__right img { height: 70vh; }
+  .about__image img { height: 60vh; }
+  .more { padding: 3rem 1.5rem; }
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+  }
+  .offers__title { text-align: left; }
+  .cta__content { padding: 0; text-align: center; }
+  footer {
+    padding: 1.2rem 1.5rem;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+}
